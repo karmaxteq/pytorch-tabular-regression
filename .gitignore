@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.xlsx
+*.pth
+*.docx
+# Generated outputs
+prediction_results*.png
+prediction_results*.xlsx
+training_loss.png
+training_validation_loss.png
+
+# Local environment configs
+.env
+.idea/
+.vscode/
+.DS_Store
